@@ -36,11 +36,6 @@ Thumbs.db
 # --- Запрещаем всё содержимое Content ---
 Content/*
 
-# --- Разрешаем ТОЛЬКО свои ассеты ---
-# Твои Blueprints (включая child от Fab)
-!Content/MyStuff/
-!Content/MyStuff/**
-
 ####################################
 # Explicitly block Fab / Megascans
 ####################################
@@ -56,10 +51,6 @@ Content/Quixel/
 # Запрещаем все ассеты по умолчанию
 *.uasset
 *.umap
-
-# Разрешаем ТОЛЬКО свои ассеты
-!Content/MyStuff/**/*.uasset
-!Content/MyStuff/**/*.umap
 
 ####################################
 # Plugins
